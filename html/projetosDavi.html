@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projetos do Davi</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@800&family=Nunito:wght@600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="../css/projetosDavi.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="nav-container">
+        <nav>
+            <div class="logo">
+                <p>Logo</p>
+            </div>
+            <div class="navPages">
+                <a href="#">Inicío</a>
+                <a href="#">Sobre o Grupo</a>
+                <a href="#">Projetos</a>
+                <a href="#">Galeria</a>
+                <a href="#">Contato</a>
+            </div>
+            <div class="navRedesSociais">
+                <a href="#"><i class="fa-brands fa-github"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                <a href="#"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+        </nav>
+    </div>
+
+    <header class="hero" id="inicio">
+        <h1>Projetos <span>do Davi Dias</span></h1>
+        <p>Os trabalhos que desenvolvi no 2º ano de Informática para Internet, na Etec Antônio Furlan. Clique em um card
+            para ver os detalhes.</p>
+        
+    </header>
+
+    <div class="filtros" id="projetos">
+        <button class="on" data-f="todos">Todos</button>
+        <button data-f="web">Web</button>
+        <button data-f="mobile">Mobile e design</button>
+    </div>
+
+    <main class="lista">
+
+        <article class="proj" data-t="web">
+            <div class="card">
+                <div class="capa"><img src="../assets/mentalista.png" alt="Tela do teste do polígrafo"></div>
+                <h2>Sistema de Teste do Polígrafo</h2>
+                <p>Questionário com 10 perguntas que dá um parecer sobre o envolvimento do investigado.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <button class="btn">Ver detalhes</button>
+            </div>
+            <dialog>
+                <div class="conteudo">
+                    <button class="fechar" aria-label="Fechar">✕</button>
+                    <h2>Sistema de Teste do Polígrafo</h2>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="cols">
+                        <div>
+                            <h3>Objetivo</h3>
+                            <p>Criar uma aplicação web para o investigador Patrick Jane: o sistema faz 10 perguntas de
+                                sim ou não, conta os "Sim" e mostra um parecer (inocente, suspeita, cúmplice ou culpada)
+                                com uma mensagem para cada resultado.</p>
+                            <h3>Tecnologias utilizadas</h3>
+                            <p>HTML para as perguntas, CSS para o tema policial e o layout responsivo, JavaScript para
+                                contar as respostas e definir o parecer.</p>
+                        </div>
+                        <div>
+                            <h3>Imagens do projeto</h3>
+                            <div class="prints uma">
+                                <img src="../assets/foto1mentalista.png" alt="Tela das perguntas do teste do polígrafo">
+                            </div>
+                        </div>
+                    </div>
+                    <details>
+                        <summary>Descrição da experiência</summary>
+                        <h4>O que aprendemos?</h4>
+                        <p>A usar condições (if/else) para transformar o número de respostas em um resultado e a mostrar
+                            esse resultado na tela com o DOM.</p>
+                        <h4>Quais dificuldades encontramos?</h4>
+                        <p>Fazer as faixas de pontuação funcionarem sem sobrepor (menos de 5, 5, de 6 a 8 e 9 ou 10) e
+                            garantir que só uma opção por pergunta pudesse ser marcada.</p>
+                        <h4>Como resolvemos os problemas?</h4>
+                        <p>Testando cada faixa com respostas diferentes e usando botões de rádio (radio) com o mesmo
+                            name em cada pergunta.</p>
+                    </details>
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="web">
+            <div class="card">
+                <div class="capa"><img src="../assets/BGS.png" alt="Página inicial do site da Osesp"></div>
+                <h2>Site da BGS</h2>
+                <p>Site de três páginas com contador regressivo para um evento em 09/10/2026.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <button class="btn">Ver detalhes</button>
+            </div>
+            <dialog>
+                <div class="conteudo">
+                    <button class="fechar" aria-label="Fechar">✕</button>
+                    <h2>Site de divulgação da abertura da BGS</h2>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Bootstrap</span>
+                    </div>
+                    <div class="cols largo">
+                        <div>
+                            <h3>Objetivo</h3>
+                            <p>Desenvolver um site de três páginas (Home, Detalhes e Contato) para divulgar um concerto
+                                da Osesp na Sala São Paulo, em 09/10/2026 às 12h00, com um contador regressivo como
+                                destaque da página inicial.</p>
+                            <h3>Tecnologias utilizadas</h3>
+                            <p>HTML5 e CSS3 para a estrutura e o visual, JavaScript para o contador, e Bootstrap para o
+                                carrossel de imagens, os ícones e o rodapé.</p>
+                        </div>
+                        <div>
+                            <h3>Imagens do projeto</h3>
+                            <div class="prints altas">
+                                <img src="../assets/BGS1.png"
+                                    alt="Página inicial do site da bgs com contador regressivo">
+                                <img src="../assets/BGS2.png" alt="Página de detalhes do concerto">
+                                <img src="../assets/BGS3.png" alt="Página de contato com formulário">
+                            </div>
+                        </div>
+                    </div>
+                    <details>
+                        <summary>Descrição da experiência</summary>
+                        <h4>O que aprendemos?</h4>
+                        <p>A organizar um site com várias páginas ligadas por navegação e a calcular o tempo restante
+                            até uma data usando o objeto Date do JavaScript.</p>
+                        <h4>Quais dificuldades encontramos?</h4>
+                        <p>Atualizar o contador a cada segundo sem erro e manter o layout bonito no celular, no tablet e
+                            no computador.</p>
+                        <h4>Como resolvemos os problemas?</h4>
+                        <p>Usando setInterval para atualizar a contagem e media queries para ajustar o layout em cada
+                            tamanho de tela.</p>
+                    </details>
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="web">
+            <div class="card">
+                <div class="capa"><img src="../assets/Shopiféricos.png" alt="Página inicial da loja virtual"></div>
+                <h2>E-commerce: identidade e cadastro</h2>
+                <p>Base de uma loja virtual com cinco páginas e formulário de cadastro validado.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <button class="btn">Ver detalhes</button>
+            </div>
+            <dialog>
+                <div class="conteudo">
+                    <button class="fechar" aria-label="Fechar">✕</button>
+                    <h2>E-commerce: identidade e cadastro</h2>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="cols largo">
+                        <div>
+                            <h3>Objetivo</h3>
+                            <p>Criar a base de uma loja virtual com cinco páginas conectadas por menu (Home, Sobre a
+                                empresa, Produtos, Cadastro e Contato), com nome, logo e slogan próprios e um formulário
+                                de cadastro validado com JavaScript.</p>
+                            <h3>Tecnologias utilizadas</h3>
+                            <p>HTML5 semântico (header, nav, main, section, footer), CSS3 com Flexbox e Grid, e
+                                JavaScript para validar o cadastro.</p>
+                        </div>
+                        <div>
+                            <h3>Imagens do projeto</h3>
+                            <div class="prints altas">
+                                <img src="../assets/shop1.png" alt="Página inicial da loja virtual">
+                                <img src="../assets/shop2.png" alt="Página sobre a loja">
+                                <img src="../assets/shop3.png" alt="Página de produtos com cards">
+                                <img src="../assets/shop4.png" alt="Formulário de cadastro">
+                                <img src="../assets/shop5.png" alt="Página de contato">
+                            </div>
+                        </div>
+                    </div>
+                    <details>
+                        <summary>Descrição da experiência</summary>
+                        <h4>O que aprendemos?</h4>
+                        <p>A usar as tags semânticas do HTML5, a montar cards de produtos com Flexbox e Grid e a validar
+                            os dados de um formulário antes de aceitar o cadastro.</p>
+                        <h4>Quais dificuldades encontramos?</h4>
+                        <p>Manter o mesmo visual nas cinco páginas e fazer a validação avisar o usuário exatamente qual
+                            campo estava errado.</p>
+                        <h4>Como resolvemos os problemas?</h4>
+                        <p>Reaproveitando o mesmo CSS em todas as páginas e criando mensagens de erro individuais para
+                            cada campo do formulário.</p>
+                    </details>
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="web">
+            <div class="card">
+                <div class="capa"><img src="../assets/calculadora.png" alt="Tela da calculadora de preços de livros"></div>
+                <h2>Calculadora Básica</h2>
+                <p>Faz as 4 operações aritmétocas entre dois números.</p>
+                <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                <button class="btn">Ver detalhes</button>
+            </div>
+            <dialog>
+                <div class="conteudo">
+                    <button class="fechar" aria-label="Fechar">✕</button>
+                    <h2>Calculadora Básica</h2>
+                    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="cols">
+                        <div>
+                            <h3>Objetivo</h3>
+                            <p>Praticar lógica de programação em uma página que recebe valores, faz o cálculo do resultado , usa if/else para decidir o resultado e exibe o resultado no visor</p>
+                            <h3>Tecnologias utilizadas</h3>
+                            <p>HTML para o formulário, CSS para o layout responsivo e JavaScript para o cálculo, as
+                                condições e a manipulação do DOM.</p>
+                        </div>
+                        <div>
+                            <h3>Imagens do projeto</h3>
+                            <div class="prints">
+                                <img src="../assets/calculadora1.png" alt="Calculadora efetuando cálculo">
+                            </div>
+                        </div>
+                    </div>
+                    <details>
+                        <summary>Descrição da experiência</summary>
+                        <h4>O que aprendemos?</h4>
+                        <p>A converter o texto digitado em número, fazer contas em JavaScript..</p>
+                        <h4>Quais dificuldades encontramos?</h4>
+                        <p>Lidar com campos vazios ou valores inválidos.</p>
+                        <h4>Como resolvemos os problemas?</h4>
+                        <p>Verificando os valores com if antes de calcular e usando toFixed para mostrar duas casas
+                            decimais.</p>
+                    </details>
+                </div>
+            </dialog>
+        </article>
+
+        <article class="proj" data-t="mobile">
+            <div class="card">
+                <div class="capa"><img src="../assets/Tareasy.png" alt="Tela da calculadora de preços de livros"></div>
+                <h2>App de Tarefas</h2>
+                <p>Gerenciador de tarefas mobile focado em produtividade.</p>
+                <div class="tags"><span>Raect-native</span><span>CSS</span><span>JavaScript</span></div>
+                <button class="btn">Ver detalhes</button>
+            </div>
+            <dialog>
+                <div class="conteudo">
+                    <button class="fechar" aria-label="Fechar">✕</button>
+                    <h2>App de Tarefas</h2>
+                    <div class="tags"><span>Raect-native</span><span>CSS</span><span>JavaScript</span></div>
+                    <div class="cols">
+                        <div>
+                            <h3>Objetivo</h3>
+                            <p>Desenvolver um app de tarefas em Raect-native treinando muito a lógica de editar, criar e editar elementos com JavaScript</p>
+                            <h3>Tecnologias utilizadas</h3>
+                            <p>Raect-native para estruturar o app, CSS para a aparencia do app e JavaScript as
+                                condições e a manipulação do DOM.</p>
+                        </div>
+                        <div>
+                            <h3>Imagens do projeto</h3>
+                            <div class="prints">
+                                <img src="../assets/Tareasy.png" alt="Calculadora efetuando cálculo">
+                            </div>
+                        </div>
+                    </div>
+                    <details>
+                        <summary>Descrição da experiência</summary>
+                        <h4>O que aprendemos?</h4>
+                        <p>A converter o texto digitado em número, fazer contas em JavaScript..</p>
+                        <h4>Quais dificuldades encontramos?</h4>
+                        <p>Lidar com campos vazios ou valores inválidos.</p>
+                        <h4>Como resolvemos os problemas?</h4>
+                        <p>Verificando os valores com if antes de calcular e usando toFixed para mostrar duas casas
+                            decimais.</p>
+                    </details>
+                </div>
+            </dialog>
+        </article>
+
+    </main>
+
+
+    <dialog class="zoom" id="zoom">
+        <button class="zfechar" aria-label="Fechar">✕</button>
+        <img alt="">
+    </dialog>
+
+    <script src="../js/script.js"></script>
+</body>
+
+</html>
